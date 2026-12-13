@@ -13,3 +13,5 @@ exclude:
   - README.md
   - POST_TEMPLATE.md
 default_image: /assets/img/og/default.png
+# Private visitor count: your GoatCounter site code (https://CODE.goatcounter.com). Empty = off.
+goatcounter: denken-mit-ki
